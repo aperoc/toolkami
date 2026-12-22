@@ -1,6 +1,6 @@
 # ToolKami - Simple Agents Made Easy
 
-ToolKami is an open sourced ["simple" framework with conceptually clear, independant parts](https://www.youtube.com/watch?v=SxdOUGdseq4) that allows you to build and work seamlessly with AI agents. It comes with a **Command Line Interface** and curated **Tools**.
+ToolKami is an open sourced ["simple" framework with conceptually clear, independent parts](https://www.youtube.com/watch?v=SxdOUGdseq4) that allows you to build and work seamlessly with AI agents. It comes with a **Command Line Interface** and curated **Tools**.
 
 [![Toolkami framework](images/framework-20251016.png)](https://toolkami.com)
 
